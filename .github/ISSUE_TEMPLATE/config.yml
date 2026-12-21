@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Internal urgent quality or safety escalation
+    url: https://github.com/
+    about: Use the approved company escalation route. Do not post sensitive incident details in public issues.
