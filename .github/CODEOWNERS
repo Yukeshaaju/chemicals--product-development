@@ -1,0 +1,6 @@
+# Replace placeholders with actual GitHub usernames or teams before enforcing reviews.
+# * @your-org/product-owners
+# /quality/ @your-org/quality
+# /compliance/ @your-org/compliance
+# /costing/ @your-org/finance
+# /marketing/ @your-org/marketing
