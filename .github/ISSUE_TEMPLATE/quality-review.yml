@@ -1,0 +1,37 @@
+name: Quality or Technical Review
+description: Track document review, sample testing or a quality decision.
+title: "[QUALITY] "
+labels: ["type:quality", "stage:testing-qa"]
+body:
+  - type: input
+    id: product_id
+    attributes:
+      label: Product ID / product name
+    validations:
+      required: true
+  - type: dropdown
+    id: review_type
+    attributes:
+      label: Review type
+      options: ["Document review", "Sample evaluation", "Specification review", "Deviation / corrective action", "Change impact assessment"]
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Approved requirements / acceptance criteria
+      description: Reference approved specifications or standards; do not invent limits.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and document references
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Findings, deviations and recommendation
+  - type: input
+    id: reviewer
+    attributes:
+      label: Quality / technical reviewer
