@@ -1,0 +1,40 @@
+name: Marketing and Product Launch
+description: Coordinate marketing readiness and launch activities.
+title: "[LAUNCH] "
+labels: ["type:launch", "stage:marketing-ready"]
+body:
+  - type: input
+    id: product_id
+    attributes:
+      label: Product ID / product name
+    validations:
+      required: true
+  - type: input
+    id: target_date
+    attributes:
+      label: Target launch date
+      placeholder: YYYY-MM-DD
+  - type: textarea
+    id: positioning
+    attributes:
+      label: Target audience, positioning and differentiators
+  - type: textarea
+    id: claims
+    attributes:
+      label: Product claims and evidence references
+      description: List claims requiring technical, quality or compliance review.
+  - type: checkboxes
+    id: deliverables
+    attributes:
+      label: Deliverables
+      options:
+        - label: Website product page / SEO
+        - label: Product catalogue / sales sheet
+        - label: LinkedIn / social content
+        - label: Marketplace listing
+        - label: Product images / packaging artwork
+        - label: Sales team briefing
+  - type: input
+    id: owner
+    attributes:
+      label: Launch owner
