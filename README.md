@@ -1,9 +1,9 @@
-# Drops Chemicals | Product Development & Commercialization
+# | Product Development & Commercialization
 
 A central product innovation system for Drops Chemicals, covering the complete lifecycle from market opportunity to launch and post-launch improvement.
 
 **Repository:** chemicals--product-development  
-**Company:** Drops Chemicals  
+**Company:** Your Name 
 **Tagline:** RELIABLE PARTNER SERVING EXCELLENCE.
 
 ## Categories
