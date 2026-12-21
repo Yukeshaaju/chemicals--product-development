@@ -1,0 +1,60 @@
+name: New Product Opportunity
+description: Register a product idea for structured evaluation.
+title: "[PRODUCT IDEA] "
+labels: ["type:product-opportunity", "stage:inbox"]
+body:
+  - type: input
+    id: product_name
+    attributes:
+      label: Proposed product name
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Product category
+      options:
+        - Industrial Chemicals
+        - Water Treatment Chemicals
+        - Food Grade Chemicals
+        - Agro Chemicals
+        - Hygiene & Homecare
+        - Specialty Chemicals
+        - Detergent & Soap Chemicals
+        - Cosmetic & Personal Care
+    validations:
+      required: true
+  - type: textarea
+    id: customer_need
+    attributes:
+      label: Customer problem or market opportunity
+      description: Distinguish evidence from assumptions.
+    validations:
+      required: true
+  - type: textarea
+    id: intended_use
+    attributes:
+      label: Intended application and target customer
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Initial evidence and sources
+  - type: input
+    id: owner
+    attributes:
+      label: Proposed product owner
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Initial priority
+      options: ["Critical", "High", "Normal", "Low"]
+      default: 2
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Intake checks
+      options:
+        - label: No passwords, personal data, confidential contracts or restricted formulations are included.
+          required: true
