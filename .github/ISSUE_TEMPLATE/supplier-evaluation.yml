@@ -1,0 +1,34 @@
+name: Supplier Evaluation
+description: Request due diligence and supplier qualification.
+title: "[SUPPLIER] "
+labels: ["type:supplier", "stage:supplier-evaluation"]
+body:
+  - type: input
+    id: product_id
+    attributes:
+      label: Product ID / product name
+    validations:
+      required: true
+  - type: input
+    id: supplier
+    attributes:
+      label: Supplier legal name
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Supplier location
+  - type: textarea
+    id: documents
+    attributes:
+      label: Documents required / received
+      description: Specification, current SDS, representative COA, licenses and relevant declarations.
+  - type: textarea
+    id: risks
+    attributes:
+      label: Due diligence questions and risks
+  - type: input
+    id: owner
+    attributes:
+      label: Evaluation owner
