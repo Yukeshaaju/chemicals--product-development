@@ -1,0 +1,18 @@
+# Local working files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+private/
